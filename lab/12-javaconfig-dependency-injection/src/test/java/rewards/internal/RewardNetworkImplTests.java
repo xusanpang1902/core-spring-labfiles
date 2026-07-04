@@ -53,7 +53,7 @@ public class RewardNetworkImplTests {
 		assertNotNull(confirmation);
 		assertNotNull(confirmation.getConfirmationNumber());
 
-		// assert an account contribution was made
+		// assert an account contribution was RewardNetworkTestsade
 		AccountContribution contribution = confirmation.getAccountContribution();
 		assertNotNull(contribution);
 
